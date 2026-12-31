@@ -1,12 +1,12 @@
 # 孙晗晔 · Hanye Sun
 
-**12 年国企大项目 PM 实战转 AI｜在造生产级 Agent 与政企 AI 真实买单数据库**
+**12 年国企大项目 PM 实战转 AI｜聚焦生产级 Agent 工程与政企 AI 落地**
 
-12y Enterprise PM -> AI Builder | Production Agent Systems, Calibrated Evals & China Enterprise AI Data
+12y Enterprise PM -> AI Builder | Production Agent Systems, Calibrated Evals & Enterprise AI Adoption
 
-我有 12 年大型项目治理与合规交付经验，现在把这套治理方法带进 **生产级 Agent 工程** 和 **政企 AI 数据与合规产品**：明确权限边界，用确定性规则约束关键操作，让每一步结果可追溯、可评测。
+我有 12 年大型项目治理与合规交付经验，现在把这套治理方法带进 **生产级 Agent 工程** 和 **政企 AI 落地与合规工作流**：明确权限边界，用确定性规则约束关键操作，让每一步结果可追溯、可评测。
 
-*I bring 12 years of large-scale program governance and compliance delivery to production AI agents, government and enterprise AI data, and compliance workflows.*
+*I bring 12 years of large-scale program governance and compliance delivery to production AI agents, enterprise AI adoption analysis, and compliance workflows.*
 
 [个人主页](https://sunhanyeai.github.io) · [X](https://x.com/SunHanyeAI) · [sunhanye888@gmail.com](mailto:sunhanye888@gmail.com)
 
@@ -21,7 +21,7 @@
 ## 正在推进 · Now Building
 
 - **生产级 Agent 安全与评测**：完善权限隔离、审批边界与长期记忆治理，结合确定性检查和独立复核，检验 Agent 在真实任务中的安全性与稳定性。
-- **政企 AI 真实买单数据与合规工作流**：构建政企 AI 采购数据库与看板，分析政企客户实际采购了哪些 AI 产品和服务；同时推进招标等业务场景中的合规审查流程。
+- **政企 AI 落地分析与合规工作流**：持续分析政企客户实际采购的 AI 产品与服务，同时推进招标等业务场景中的合规审查流程。
 - **合奏（Ensemble）· 人机协同与多 Agent 编排引擎**：解决长链路任务中多 Agent 分工失控与缺少人工把关的问题，聚焦任务编排、权限分级、关键节点人工确认与全过程可追溯（构建中，即将公开）。
 
 ## 联系与主页 · Connect
